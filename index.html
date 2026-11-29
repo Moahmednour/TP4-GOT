@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TP4 - Matrice Game of Thrones</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-content">
+      <strong>TP4 · D3.js</strong>
+      <span>Université Lyon 1 - Master 2 Data Science</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="introduction">
+      <p class="subtitle">Visualisation de données spatiales et de réseaux</p>
+      <h1>Les relations dans Game of Thrones</h1>
+      <p>Une matrice d'adjacence pour explorer les liens entre 107 personnages, leurs zones géographiques et leur influence.</p>
+    </div>
+
+    <div class="dashboard">
+      <section class="matrix-panel">
+        <div class="panel-title">
+          <div>
+            <h2>Matrice des personnages</h2>
+            <p>Survolez une case pour connaître les personnages liés.</p>
+          </div>
+          <label for="ordre" class="sort-control">
+            Trier par
+            <select id="ordre">
+              <option value="appearances">Ordre d'apparition</option>
+              <option value="zones">Zone géographique</option>
+              <option value="influences">Influence</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="matrix-scroll">
+          <div id="visu-tp4"></div>
+        </div>
+        <p class="matrix-note">Chaque case correspond à une paire de personnages. Les noms sont indiqués sur les deux axes.</p>
+        <p id="message" role="status">Chargement des données…</p>
+      </section>
+
+      <aside class="information">
+        <h2>En quelques chiffres</h2>
+        <div class="stats-grid">
+          <div class="stat"><span>Personnages</span><strong id="nb-personnages">—</strong></div>
+          <div class="stat"><span>Relations</span><strong id="nb-relations">—</strong></div>
+          <div class="stat"><span>Poids maximal</span><strong id="poids-max">—</strong></div>
+  
+      </aside>  
+    </div>
+
+    <footer>Source : données Game of Thrones fournies pour le TP4 · Université Lyon 1</footer>
+  </main>
+
+  <div id="tooltip" class="tooltip"></div>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  <script src="data/matrixManagement.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
