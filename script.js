@@ -151,14 +151,6 @@ d3.json("data/got_social_graph.json").then(function(graph) {
       item.append("span").text(`Zone ${zone}`);
     });
 
-  d3.select("#nb-personnages").text(nodes.length);
-  d3.select("#nb-relations").text(links.length);
-  d3.select("#poids-max").text(maxWeight);
-  d3.select("#message").text("Données chargées. Changez l'ordre avec le menu déroulant.");
-
 }).catch(function(error) {
   console.error(error);
-  d3.select("#message").text(
-    "Impossible de charger le graphe. Vérifiez les fichiers dans data/."
-  );
 });
