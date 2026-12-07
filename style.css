@@ -2,32 +2,27 @@
 
 body {
   margin: 0;
-  background: #f6f8fb;
+  background: white;
   color: #243247;
   font-family: Arial, Helvetica, sans-serif;
 }
 
-.container { max-width: 1450px; margin: 0 auto; padding: 0 18px 28px; }
+.container { max-width: 960px; margin: 0 auto; padding: 0 18px 28px; }
 
-.introduction { padding: 25px 0 18px; }
+.introduction { padding: 25px 0 18px; text-align: center; }
 .subtitle { margin: 0; color: #27629b; font-size: 13px; font-weight: bold; }
 h1 { font-size: 30px; margin: 9px 0 10px; }
 .introduction > p:last-child { color: #647184; font-size: 14px; line-height: 1.5; margin: 0; }
 h2 { margin: 0; font-size: 18px; }
 h3 { margin: 0 0 9px; font-size: 14px; }
 
-/* La matrice doit garder le maximum de place disponible */
-.matrix-panel {
-  background: white;
-  border: 1px solid #dfe5ed;
-  border-radius: 8px;
-}
-.matrix-panel { min-width: 0; padding: 17px; }
+.matrix-panel { min-width: 0; }
 .panel-title {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
+  gap: 12px;
+  text-align: center;
   padding-bottom: 2px;
 }
 .panel-title p { margin: 7px 0 0; color: #647184; font-size: 12px; }
@@ -78,7 +73,5 @@ p { margin: 0; font-size: 12px; color: #647184; line-height: 1.6; }
   .container { padding: 0 12px 20px; }
   .introduction { padding: 22px 0 18px; }
   h1 { font-size: 25px; }
-  .matrix-panel { padding: 12px; }
-  .panel-title { flex-direction: column; align-items: flex-start; }
   #visu-tp4 svg { min-width: 760px; }
 }
