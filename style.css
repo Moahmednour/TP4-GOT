@@ -7,19 +7,7 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
-/* Même en-tête que le TP3 */
-.container { max-width: 1450px; margin: 0 auto; padding: 0 18px; }
-.topbar { background: white; border-bottom: 1px solid #dfe5ed; }
-.topbar-content {
-  min-height: 65px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  font-size: 13px;
-  color: #657185;
-}
-.topbar strong { color: #204e7b; font-size: 16px; }
+.container { max-width: 1450px; margin: 0 auto; padding: 0 18px 28px; }
 
 .introduction { padding: 25px 0 18px; }
 .subtitle { margin: 0; color: #27629b; font-size: 13px; font-weight: bold; }
@@ -98,7 +86,6 @@ p { margin: 0; font-size: 12px; color: #647184; line-height: 1.6; }
   line-height: 1.6;
   box-shadow: 0 4px 14px #14253a26;
 }
-footer { padding: 17px 0 28px; color: #778398; font-size: 12px; }
 
 /* Sur ordinateur moyen, la matrice prend toute la largeur */
 @media (max-width: 1250px) {
@@ -109,8 +96,7 @@ footer { padding: 17px 0 28px; color: #778398; font-size: 12px; }
 
 }
 @media (max-width: 750px) {
-  .container { padding: 0 12px; }
-  .topbar-content { flex-wrap: wrap; padding-top: 12px; padding-bottom: 12px; }
+  .container { padding: 0 12px 20px; }
   .introduction { padding: 22px 0 18px; }
   h1 { font-size: 25px; }
   .matrix-panel, .information { padding: 12px; }
